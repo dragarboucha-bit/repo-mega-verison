@@ -12,10 +12,10 @@
   "mods_url": "",
   "mods_version": "1",
 
-  "apk_version_code": 2009,
-  "apk_version_name": "1.0.9",
-  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.9.apk",
-  "apk_sha256": "1f97a065e11f823e97632d15916f2234e55c90c9d320e95c47dfb8557fadcc5e",
+  "apk_version_code": 2010,
+  "apk_version_name": "1.0.10",
+  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.10.apk",
+  "apk_sha256": "4eab787425514683685b652c9cf3944cdbd615ebfa86587445b4a85e6f0e90a0",
   "apk_mandatory": true,
   "apk_min_version_code": 0,
   "apk_notes": "Fix crash after login / spawn"

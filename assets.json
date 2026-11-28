@@ -1,5 +1,5 @@
 {
-  "version": "13",
+  "version": "14",
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -99,9 +99,9 @@
     },
     {
       "path": "models/txd/ml_spin.txd",
-      "size": 18056812,
-      "sha256": "62ea81bfbf6f491b78fd67c8e37df6bbcb11f2fca0e06462a603226033049d22",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_spin.txd"
+      "size": 7193512,
+      "sha256": "f8c6689ab56b0e871b8ab466b38b50672cad94794422bd22be54be966b500342",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/mobile/ml_spin.txd"
     },
     {
       "path": "models/txd/ml_ui.txd",
@@ -177,15 +177,15 @@
     },
     {
       "path": "models/txd/ml_xlogin.txd",
-      "size": 5281288,
-      "sha256": "4e5cecb03cd904b0733e012d2b5ea99e757caa4e1df297cf4082054ac2e15196",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_xlogin.txd"
+      "size": 3039272,
+      "sha256": "5d5e352aee0443cdca22c03bf73fefe67fb28e44fd6dc2828b6a7da84c95c03b",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/mobile/ml_xlogin.txd"
     },
     {
       "path": "models/txd/ml_xui.txd",
-      "size": 2791944,
-      "sha256": "7b80ac4f92aa9add8925345478467c3895000e6f297483aff475e1a3130e1bb2",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_xui.txd"
+      "size": 2099624,
+      "sha256": "4a99618df4c7bdcab62bf0d3d4f268086f216a25c8adc7042d13763d618c7bee",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/mobile/ml_xui.txd"
     }
   ],
   "packs": {},

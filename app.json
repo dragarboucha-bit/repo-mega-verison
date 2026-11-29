@@ -12,11 +12,11 @@
   "mods_url": "",
   "mods_version": "1",
 
-  "apk_version_code": 2011,
-  "apk_version_name": "1.0.11",
-  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.11.apk",
-  "apk_sha256": "0fddeefffcbf6b3d583073f24ac6392e34d0c862aa2ab7754497f5147de3fc22",
+  "apk_version_code": 2012,
+  "apk_version_name": "1.0.12",
+  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.12.apk",
+  "apk_sha256": "3d0cf3d67b3cc900db9b4c011d112bcf5d477308c48827ee68e4b39c93a93a38",
   "apk_mandatory": true,
   "apk_min_version_code": 0,
-  "apk_notes": "Fix random crash at spawn / verify"
+  "apk_notes": "Fix crash after spawn (HUD textures)"
 }

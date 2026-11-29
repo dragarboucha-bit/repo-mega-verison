@@ -1,5 +1,5 @@
 {
-  "version": "18",
+  "version": "19",
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -220,64 +220,64 @@
     {
       "archive": "texdb/gta3.img",
       "name": "lapd1.dff",
-      "size": 3395799,
-      "sha256": "9a0729e3f5843478aff8eedd5ff6ca4c01c06fc2dc1fa3ee454fb481b71841f1",
+      "size": 3226135,
+      "sha256": "6e9c1c321ddde70da85744e44c5a4fec7d960d0c487b5e8c7ff3b748f12c2950",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/lapd1.dff"
     },
     {
       "archive": "texdb/gta3.img",
       "name": "sfpd1.dff",
-      "size": 3395799,
-      "sha256": "9a0729e3f5843478aff8eedd5ff6ca4c01c06fc2dc1fa3ee454fb481b71841f1",
+      "size": 3226135,
+      "sha256": "6e9c1c321ddde70da85744e44c5a4fec7d960d0c487b5e8c7ff3b748f12c2950",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/lapd1.dff"
     },
     {
       "archive": "texdb/gta3.img",
       "name": "swat.dff",
-      "size": 3395799,
-      "sha256": "27fdb60380a0b43d337f2ebaa899b31f5d10f3bca2093f56c65f24ad630e3466",
+      "size": 3226135,
+      "sha256": "18e0d5fb8eed19bca84efd9c342cbac19ffe6a785f70b90391d77b0b44566a25",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/swat.dff"
     },
     {
       "archive": "texdb/gta3.img",
       "name": "army.dff",
-      "size": 3395799,
-      "sha256": "bb6c5fa9bad7882bb2f9bbe2c15f61a87f27888171c3f8df6572d47bb507d607",
+      "size": 3226135,
+      "sha256": "bad0dd3bf8880d4ea9c4268864177f83225b0d1285fb158316b8c5c4372baba3",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/army.dff"
     },
     {
       "archive": "texdb/gta3.img",
       "name": "lvpd1.dff",
-      "size": 3395799,
-      "sha256": "65f08423b2a18afd824100b54ee6bf6a433ed5878762d3d558f0d433e1593d2a",
+      "size": 3226135,
+      "sha256": "f00310f25e586aa9859ea4d2595aa5044d977830cfca35d841491a99a4073e83",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/lvpd1.dff"
     },
     {
       "archive": "texdb/gta3.img",
       "name": "laemt1.dff",
-      "size": 3395799,
-      "sha256": "6c518aafcaa7d2a307d3434c7927b20178b4daccb34772b7e82dc372a63180c0",
+      "size": 3226135,
+      "sha256": "0098c422d5f17aabb3bd7f522854f0ac750e621774e5526ae1e816938dfecc72",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/laemt1.dff"
     },
     {
       "archive": "texdb/gta3.img",
       "name": "lvemt1.dff",
-      "size": 3395799,
-      "sha256": "6c518aafcaa7d2a307d3434c7927b20178b4daccb34772b7e82dc372a63180c0",
+      "size": 3226135,
+      "sha256": "0098c422d5f17aabb3bd7f522854f0ac750e621774e5526ae1e816938dfecc72",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/laemt1.dff"
     },
     {
       "archive": "texdb/gta3.img",
       "name": "sfemt1.dff",
-      "size": 3395799,
-      "sha256": "6c518aafcaa7d2a307d3434c7927b20178b4daccb34772b7e82dc372a63180c0",
+      "size": 3226135,
+      "sha256": "0098c422d5f17aabb3bd7f522854f0ac750e621774e5526ae1e816938dfecc72",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/laemt1.dff"
     },
     {
       "archive": "texdb/gta3.img",
       "name": "wmoice.dff",
-      "size": 3452823,
-      "sha256": "4fe08b2f22385ee0c526f38898f48296dd4b5bebfbc44e9cb827bc4da537edf0",
+      "size": 3280663,
+      "sha256": "b071d236065c5877370077b37036221df081e5548131f3b7f09810cf736aa53b",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/wmoice.dff"
     },
     {

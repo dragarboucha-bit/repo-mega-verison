@@ -12,11 +12,11 @@
   "mods_url": "",
   "mods_version": "1",
 
-  "apk_version_code": 2014,
-  "apk_version_name": "1.0.14",
-  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.14.apk",
-  "apk_sha256": "efdf8304f6981d2751a9317e8fe3ef17cad0a0f5f6ff248dcf16e41aefabd8c7",
+  "apk_version_code": 2015,
+  "apk_version_name": "1.0.15",
+  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.15.apk",
+  "apk_sha256": "f2809f376113ce072744cc1171ee05b100cc6450e6f8585e7d7d07da177860a9",
   "apk_mandatory": true,
   "apk_min_version_code": 0,
-  "apk_notes": "Fix crash with skins"
+  "apk_notes": "Fix crash in the radar after spawn"
 }

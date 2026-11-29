@@ -12,11 +12,11 @@
   "mods_url": "",
   "mods_version": "1",
 
-  "apk_version_code": 2012,
-  "apk_version_name": "1.0.12",
-  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.12.apk",
-  "apk_sha256": "3d0cf3d67b3cc900db9b4c011d112bcf5d477308c48827ee68e4b39c93a93a38",
+  "apk_version_code": 2013,
+  "apk_version_name": "1.0.13",
+  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.13.apk",
+  "apk_sha256": "df53b0b3fc8515a3ffc7e7c3b78881eae61c5e6146abf691a9bdc7fc7970e92c",
   "apk_mandatory": true,
   "apk_min_version_code": 0,
-  "apk_notes": "Fix crash after spawn (HUD textures)"
+  "apk_notes": "Radio and weapon buttons"
 }

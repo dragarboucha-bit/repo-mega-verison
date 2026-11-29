@@ -12,11 +12,11 @@
   "mods_url": "",
   "mods_version": "1",
 
-  "apk_version_code": 2013,
-  "apk_version_name": "1.0.13",
-  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.13.apk",
-  "apk_sha256": "df53b0b3fc8515a3ffc7e7c3b78881eae61c5e6146abf691a9bdc7fc7970e92c",
+  "apk_version_code": 2014,
+  "apk_version_name": "1.0.14",
+  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.14.apk",
+  "apk_sha256": "efdf8304f6981d2751a9317e8fe3ef17cad0a0f5f6ff248dcf16e41aefabd8c7",
   "apk_mandatory": true,
   "apk_min_version_code": 0,
-  "apk_notes": "Radio and weapon buttons"
+  "apk_notes": "Fix crash with skins"
 }

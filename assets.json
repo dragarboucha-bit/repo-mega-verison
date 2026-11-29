@@ -1,5 +1,5 @@
 {
-  "version": "16",
+  "version": "17",
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -33,8 +33,8 @@
     },
     {
       "path": "models/txd/ml_hud.txd",
-      "size": 152104,
-      "sha256": "3aa0cb2b9c7f1fed41fdf8d322d9c813ef6eb21266fc7994a63cca5680f7dfa9",
+      "size": 1669816,
+      "sha256": "b13a132ed35dd0175c406d08059d639030a0927e8a4ef1f21edf5a826239669d",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/ml_hud.txd"
     },
     {
@@ -45,14 +45,14 @@
     },
     {
       "path": "models/txd/ml_branding.txd",
-      "size": 53800,
-      "sha256": "1855440eddfcd7e56b0314f73a0fd87a769d671fd948ae4f2d3a6eda6437e8c4",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_branding.txd"
+      "size": 185000,
+      "sha256": "ab1b87bb917bd873b6bb5a5add8ab376acf057be2cd0bec9366390913a31a4a3",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/ml_branding.txd"
     },
     {
       "path": "models/txd/ml_phone.txd",
-      "size": 989736,
-      "sha256": "09f0733f5e23025dd4214dccf3857d99aa52a195cfc6008e2ff192d5ff602db5",
+      "size": 1175080,
+      "sha256": "1b60b651a0cf585d8047dfceb90ca72f0765e71b25d961a0d45531b48850be19",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/ml_phone.txd"
     },
     {

@@ -7,11 +7,11 @@
   "winter": true,
   "mods_url": "",
   "mods_version": "1",
-  "apk_version_code": 2024,
-  "apk_version_name": "1.0.24",
-  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.24.apk",
-  "apk_sha256": "350c6a7c3b3d4e15c48e24b80e47deebea3579793cc72eb41bafb4b1b5e090c4",
+  "apk_version_code": 2025,
+  "apk_version_name": "1.0.25",
+  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.25.apk",
+  "apk_sha256": "02a5ce8a156e0bde254ed593a5ba976b1789e15dca07d8e3a39e564253aff6e7",
   "apk_mandatory": true,
   "apk_min_version_code": 0,
-  "apk_notes": "Smoother FPS in busy areas (Grove Street), /snow on|off saved"
+  "apk_notes": "Fix wrong password: time from internet"
 }

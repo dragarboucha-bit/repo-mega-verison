@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 27,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -231,8 +231,8 @@
     },
     {
       "path": "models/txd/ml_park.txd",
-      "size": 4576872,
-      "sha256": "f676f4b3de78bdc062716872c25e4014092db6350827ce94e44fc52ac6d27833",
+      "size": 4386728,
+      "sha256": "dd18a0496a73b56262565e110367bbca4d54de36877873ab355e7d4ab6e0bf82",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_park.txd"
     }
   ],

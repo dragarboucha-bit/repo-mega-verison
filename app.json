@@ -7,11 +7,11 @@
   "winter": true,
   "mods_url": "",
   "mods_version": "1",
-  "apk_version_code": 2025,
-  "apk_version_name": "1.0.25",
-  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.25.apk",
-  "apk_sha256": "02a5ce8a156e0bde254ed593a5ba976b1789e15dca07d8e3a39e564253aff6e7",
+  "apk_version_code": 2026,
+  "apk_version_name": "1.0.26",
+  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.26.apk",
+  "apk_sha256": "ee1e2c183918a586f56af84f88671671ab87c50ef3e179f08334fd18d937286d",
   "apk_mandatory": true,
   "apk_min_version_code": 0,
-  "apk_notes": "Fix wrong password: time from internet"
+  "apk_notes": "FPS: no more lag when mappings, stash, HUD and textures load"
 }

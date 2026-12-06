@@ -7,11 +7,11 @@
   "winter": true,
   "mods_url": "",
   "mods_version": "1",
-  "apk_version_code": 2026,
-  "apk_version_name": "1.0.26",
-  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.26.apk",
-  "apk_sha256": "ee1e2c183918a586f56af84f88671671ab87c50ef3e179f08334fd18d937286d",
+  "apk_version_code": 2028,
+  "apk_version_name": "1.0.28",
+  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.28.apk",
+  "apk_sha256": "2987537b36aae24ef42513a5b3d133fd8d2749bf2c837bad259c7e377fbdf513",
   "apk_mandatory": true,
   "apk_min_version_code": 0,
-  "apk_notes": "FPS: no more lag when mappings, stash, HUD and textures load"
+  "apk_notes": "Carry / drag / escort smooth (no more teleport), animations kept"
 }

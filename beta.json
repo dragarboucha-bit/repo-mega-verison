@@ -1,0 +1,20 @@
+{
+  "status_server": true,
+  "data_url": "https://www.mediafire.com/file/rhkel93l3frrgtn/files.zip/file",
+  "data_version": "1",
+  "data_size": 0,
+  "data_sentinel": "SAMP/SAMP.ide",
+  "winter": true,
+  "mods_url": "",
+  "mods_version": "1",
+  "prelaunch": true,
+  "prelaunch_message": "Mega Life Roleplay is in its pre-installation phase (Beta 0.1). Your game is installed and verified: the server opens soon. Only the staff can join for now.",
+  "apk_version_code": 2032,
+  "apk_version_name": "Beta 0.1.32",
+  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_Beta_0.1.32.apk",
+  "apk_sha256": "ee7044de16e4e9571714d2adbd6aa7949a3e6b7912a6067c42bf7573dbc19fdf",
+  "apk_mandatory": false,
+  "apk_min_version_code": 0,
+  "apk_notes": "MEGA LIFE MOBILE - BETA 0.1",
+  "app_testers": []
+}

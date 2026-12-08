@@ -7,11 +7,15 @@
   "winter": true,
   "mods_url": "",
   "mods_version": "1",
-  "apk_version_code": 2028,
-  "apk_version_name": "1.0.28",
-  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.28.apk",
-  "apk_sha256": "2987537b36aae24ef42513a5b3d133fd8d2749bf2c837bad259c7e377fbdf513",
+  "apk_version_code": 2029,
+  "apk_version_name": "1.0.29",
+  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.29.apk",
+  "apk_sha256": "e919545f5ccf57776287740cadc352174943d07e6b858f33398c8f0f2584ed4d",
   "apk_mandatory": true,
   "apk_min_version_code": 0,
-  "apk_notes": "Carry / drag / escort smooth (no more teleport), animations kept"
+  "apk_notes": "Mega Life Mobile moved to a new app: Beta 0.1",
+  "migrate_apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_Beta_0.1.32.apk",
+  "migrate_apk_sha256": "ee7044de16e4e9571714d2adbd6aa7949a3e6b7912a6067c42bf7573dbc19fdf",
+  "migrate_package": "tn.megaliferoleplay.launcher",
+  "migrate_notes": "Server: MEGA LIFE ROLEPLAY - OFFICIAL (mega-life.top:7777)."
 }

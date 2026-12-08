@@ -1,5 +1,5 @@
 {
-  "version": 30,
+  "version": 31,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -240,6 +240,12 @@
       "size": 4495508,
       "sha256": "be292b85766534709f88cbd242898d0775092e84833c8aaecb724be538fc8a0b",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_lspd.txd"
+    },
+    {
+      "path": "models/txd/ml_hosp.txd",
+      "size": 6130740,
+      "sha256": "d3642e721ecb6327bdce9d7b6465b9963dd4c9461edd68608bcf5bad516bd610",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_hosp.txd"
     }
   ],
   "packs": {},

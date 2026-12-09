@@ -13,9 +13,5 @@
   "apk_sha256": "e919545f5ccf57776287740cadc352174943d07e6b858f33398c8f0f2584ed4d",
   "apk_mandatory": true,
   "apk_min_version_code": 0,
-  "apk_notes": "Mega Life Mobile moved to a new app: Beta 0.1",
-  "migrate_apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_Beta_0.1.32.apk",
-  "migrate_apk_sha256": "ee7044de16e4e9571714d2adbd6aa7949a3e6b7912a6067c42bf7573dbc19fdf",
-  "migrate_package": "tn.megaliferoleplay.launcher",
-  "migrate_notes": "Server: MEGA LIFE ROLEPLAY - OFFICIAL (mega-life.top:7777)."
+  "apk_notes": "Mega Life Mobile 1.0.29"
 }

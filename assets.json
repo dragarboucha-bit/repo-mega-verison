@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -258,6 +258,12 @@
       "size": 3218532,
       "sha256": "9302ec4ad5821f238e503f317d91c6e33aedd4ce44b886acf2f6015907b958cb",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/vehicles/ambulan.txd"
+    },
+    {
+      "path": "models/txd/ml_prison.txd",
+      "size": 6453032,
+      "sha256": "f8720bc1f28af4d8c44b7e3b5974e1c7e6309e8bcda2d30aa6870a85ada7943c",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_prison.txd"
     }
   ],
   "packs": {},

@@ -1,5 +1,5 @@
 {
-  "version": 36,
+  "version": 37,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -256,7 +256,7 @@
     {
       "path": "models/txd/ambulan.txd",
       "size": 3218532,
-      "sha256": "9302ec4ad5821f238e503f317d91c6e33aedd4ce44b886acf2f6015907b958cb",
+      "sha256": "c4ae95c6f668ddf3aaf020236019ecf532de8d4e4d5474aafaf28b96ea00d23b",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/vehicles/ambulan.txd"
     },
     {
@@ -377,7 +377,7 @@
       "archive": "texdb/gta3.img",
       "name": "ambulan.dff",
       "size": 7559168,
-      "sha256": "cf3b24c3de1fa7e488c24026d7eeda2a5423b92da75bf3a005fc3838ec6e6e20",
+      "sha256": "a266a36a31188d479bf6ea5aa9d32edddc00ef4a1d05b7a3b144b2fa655a5305",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/vehicles/ambulan.dff"
     }
   ]

@@ -7,11 +7,11 @@
   "winter": true,
   "mods_url": "",
   "mods_version": "1",
-  "apk_version_code": 2038,
-  "apk_version_name": "1.0.38",
-  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.38.apk",
-  "apk_sha256": "1f12fb57ff80640f68600136403ee6e3943d10107682a0ccf0524b2068f74477",
+  "apk_version_code": 2047,
+  "apk_version_name": "1.0.47",
+  "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_1.0.47.apk",
+  "apk_sha256": "81e1b347f6af2ceb8b41abb5b0326edcd1e73b2d4ff5b8c37381af6382b1dbf8",
   "apk_mandatory": true,
   "apk_min_version_code": 0,
-  "apk_notes": "Mega Life Mobile 1.0.38"
+  "apk_notes": "Mega Life Mobile 1.0.47"
 }

@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -178,7 +178,7 @@
     {
       "path": "models/txd/ml_xlogin.txd",
       "size": 3039272,
-      "sha256": "5d5e352aee0443cdca22c03bf73fefe67fb28e44fd6dc2828b6a7da84c95c03b",
+      "sha256": "f344cb2dbd0ee2e84498b231f2bd9cc0547d38698b549ad0201620468554311f",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/mobile/ml_xlogin.txd"
     },
     {

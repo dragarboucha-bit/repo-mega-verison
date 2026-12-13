@@ -1,5 +1,5 @@
 {
-  "version": 37,
+  "version": 38,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -264,6 +264,18 @@
       "size": 6453032,
       "sha256": "f8720bc1f28af4d8c44b7e3b5974e1c7e6309e8bcda2d30aa6870a85ada7943c",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_prison.txd"
+    },
+    {
+      "path": "models/txd/ml_mine.txd",
+      "size": 3373096,
+      "sha256": "5bc419ff9f9209c711994fe9c162b36f6d12aad639877407ed3c31fc50b0d533",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_mine.txd"
+    },
+    {
+      "path": "models/txd/ml_food.txd",
+      "size": 557608,
+      "sha256": "257cb5966e1d6c4d6ddbe28034af35ee6b836d4033a19415c47236d2f56f86df",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_food.txd"
     }
   ],
   "packs": {},

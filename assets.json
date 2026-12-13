@@ -1,5 +1,5 @@
 {
-  "version": 39,
+  "version": 40,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -273,8 +273,8 @@
     },
     {
       "path": "models/txd/ml_food.txd",
-      "size": 557608,
-      "sha256": "257cb5966e1d6c4d6ddbe28034af35ee6b836d4033a19415c47236d2f56f86df",
+      "size": 693160,
+      "sha256": "dc64e56326c3752795f19d9c4f5610b7adb1edff4ac83ada7d16587231b35039",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_food.txd"
     }
   ],

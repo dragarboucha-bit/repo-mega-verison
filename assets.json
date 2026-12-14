@@ -1,5 +1,5 @@
 {
-  "version": 41,
+  "version": 42,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -266,16 +266,22 @@
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_prison.txd"
     },
     {
-      "path": "models/txd/ml_mine.txd",
-      "size": 3192872,
-      "sha256": "e9c212518d28653f867e45692ee2afa3e3aeab77902b3769714b9a8fa9e0836d",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_mine.txd"
-    },
-    {
       "path": "models/txd/ml_food.txd",
       "size": 693160,
       "sha256": "dc64e56326c3752795f19d9c4f5610b7adb1edff4ac83ada7d16587231b35039",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_food.txd"
+    },
+    {
+      "path": "models/txd/ml_plaza.txd",
+      "size": 1828648,
+      "sha256": "f17420dd3fc5289b0d6a5f64af12b535a4f8912607a6625b1559e0f964b4e70a",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_plaza.txd"
+    },
+    {
+      "path": "models/txd/ml_mine.txd",
+      "size": 3192872,
+      "sha256": "06d4987109287a095ca9e38cb80bc88743817e4abb9b888e472618b454856a07",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_mine.txd"
     }
   ],
   "packs": {},

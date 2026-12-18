@@ -1,5 +1,5 @@
 {
-  "version": 44,
+  "version": 45,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -288,6 +288,24 @@
       "size": 3090280,
       "sha256": "f2daac290659d8b9c0d9b51c4c5d968952f8dccfbe18bcc912dec7e571c7b44c",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_bank.txd"
+    },
+    {
+      "path": "models/txd/ml_pdmech.txd",
+      "size": 4454900,
+      "sha256": "44d4a9cffccabebfc4ceb07fdcbc9817534db0726120b497aba5e6eee4c5435e",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_pdmech.txd"
+    },
+    {
+      "path": "models/txd/ml_xchar.txd",
+      "size": 8792488,
+      "sha256": "fe7dc714cb73307c2287adcb25d9efde9c54b41302a7f5ec039ce49ea2e12372",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_xchar.txd"
+    },
+    {
+      "path": "models/txd/ml_dealer.txd",
+      "size": 9975868,
+      "sha256": "5fd5731ab85ba1abd89ba1f3ea2cb4ff9df332e8385e8da980db6010b783d1dc",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_dealer.txd"
     }
   ],
   "packs": {},

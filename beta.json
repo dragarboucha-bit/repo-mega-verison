@@ -7,7 +7,7 @@
   "winter": true,
   "mods_url": "",
   "mods_version": "1",
-  "prelaunch": true,
+  "prelaunch": false,
   "prelaunch_message": "Mega Life Roleplay is in its pre-installation phase (Beta 0.1). Your game is installed and verified: the server opens soon. Only the staff can join for now.",
   "apk_version_code": 2084,
   "apk_version_name": "Beta 0.1.84",

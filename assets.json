@@ -1,5 +1,5 @@
 {
-  "version": 46,
+  "version": 47,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -312,6 +312,36 @@
       "size": 2711568,
       "sha256": "ebd851ca900f36d632be7ba757a35125f782cd2af291d83e76e0384928891080",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_jobs.txd"
+    },
+    {
+      "path": "models/txd/dnb2.txd",
+      "size": 820136,
+      "sha256": "e376fc34ff0cc6cc1cb97987ea7c6347d0ff99d9c3aa68de7bef76b9075eacb5",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/dnb2.txd"
+    },
+    {
+      "path": "models/txd/dnb3.txd",
+      "size": 599336,
+      "sha256": "49f5fb638b99675a49173d9da92f5b914bdeecbb8a86ca845892ceba43f612c9",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/dnb3.txd"
+    },
+    {
+      "path": "models/txd/triada.txd",
+      "size": 377640,
+      "sha256": "6240a3525c55dd1034392430df8404129344adbb71e0e8af189341105127f9c9",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/triada.txd"
+    },
+    {
+      "path": "models/txd/triadb.txd",
+      "size": 722600,
+      "sha256": "23089e92097b5c7d941129b8e25c849d7c8f6613f41ab2106d2bff209e233a54",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/triadb.txd"
+    },
+    {
+      "path": "models/txd/triboss.txd",
+      "size": 386344,
+      "sha256": "f2bc818f3beecc0cb1e0a433fdc9b83898024d9cd722ab57613be1fedd1988b7",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/triboss.txd"
     }
   ],
   "packs": {},
@@ -427,6 +457,41 @@
       "size": 7559168,
       "sha256": "a266a36a31188d479bf6ea5aa9d32edddc00ef4a1d05b7a3b144b2fa655a5305",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/vehicles/ambulan.dff"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "dnb2.dff",
+      "size": 3322392,
+      "sha256": "7fbfa7051dfce1b2ce2c49bffdc2a38a2c24e72e950e93ae4a3ba59be6f494e7",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/dnb2.dff"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "dnb3.dff",
+      "size": 1132775,
+      "sha256": "06acdad6659bad09e26e78f5a87f78cf02d1d05523f1781873cb44ce901afc25",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/dnb3.dff"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "triada.dff",
+      "size": 832136,
+      "sha256": "328254f7459d8d64b9bb0846c6991df1d6aa75d3874b5c343eaa72049e58f0f8",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/triada.dff"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "triadb.dff",
+      "size": 1426515,
+      "sha256": "46c2ccc174e3897f45fe610fadcbcf38300a077ff5a4caf919d24d7917e1d0d5",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/triadb.dff"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "triboss.dff",
+      "size": 3745967,
+      "sha256": "f390cd85f4fec1856bc2735f6129190b752bdb1941a8466c51c4aa7242a5f283",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/mobile/triboss.dff"
     }
   ]
 }

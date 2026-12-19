@@ -1,5 +1,5 @@
 {
-  "version": 54,
+  "version": 55,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -306,6 +306,12 @@
       "size": 11200536,
       "sha256": "a19ccbd0d1481e6b58048b22d120e242fd0bf9b9f8060c1565114de5533830a7",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_dealer.txd"
+    },
+    {
+      "path": "models/txd/ml_fgar.txd",
+      "size": 2561704,
+      "sha256": "c53ba448cb17ee139bad3fcfacf35e790288c1f3a7141dd33181aaa35556e105",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_fgar.txd"
     },
     {
       "path": "models/txd/ml_jobs.txd",

@@ -1,5 +1,5 @@
 {
-  "version": 52,
+  "version": 53,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -15,8 +15,8 @@
     },
     {
       "path": "models/txd/velohost.txd",
-      "size": 524456,
-      "sha256": "d413261ed0c4741119ca3a7fccb5cb554430b537b5a78f966232cdc10287224c",
+      "size": 262312,
+      "sha256": "f93a829276030d91a7ee72799c431f947530a012b393ba6129c2f9758e4bebc8",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/velohost.txd"
     },
     {

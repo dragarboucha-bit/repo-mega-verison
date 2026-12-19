@@ -1,5 +1,5 @@
 {
-  "version": 53,
+  "version": 54,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -362,10 +362,10 @@
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/vehicles/solair.txd"
     },
     {
-      "path": "models/txd/nrg500.txd",
+      "path": "models/txd/fcr900.txd",
       "size": 2685176,
       "sha256": "e0cf11803e3f2493733a967ed0a1a4d2f1deef85f0a2af7b8ebd5123a56013df",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/vehicles/nrg500.txd"
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/vehicles/fcr900.txd"
     },
     {
       "path": "models/txd/merit.txd",
@@ -552,10 +552,10 @@
     },
     {
       "archive": "texdb/gta3.img",
-      "name": "nrg500.dff",
+      "name": "fcr900.dff",
       "size": 4518413,
       "sha256": "18bb06db584735714aba6b2a7da20da1e92c3d5386a1f3d9e05bc867bf186ef3",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/vehicles/nrg500.dff"
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/vehicles/fcr900.dff"
     },
     {
       "archive": "texdb/gta3.img",

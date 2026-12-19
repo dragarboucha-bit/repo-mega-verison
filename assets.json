@@ -1,5 +1,5 @@
 {
-  "version": 48,
+  "version": 49,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -372,6 +372,12 @@
       "size": 4593904,
       "sha256": "03362cbd0b87130cda286f4122465773785f140d87d9ee2fdcfc729e4bde60ab",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/vehicles/merit.txd"
+    },
+    {
+      "path": "models/txd/securica.txd",
+      "size": 1659624,
+      "sha256": "61a5d34843dea7ce4b27af00e272f08af11e7d6a116a294a00830a5c2e7a214b",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/vehicles/securica.txd"
     }
   ],
   "packs": {},
@@ -557,6 +563,13 @@
       "size": 15933382,
       "sha256": "ac737dd3806cedd8624c9c16422aa40ab183674babb53a2d69a4228dc0ca3193",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/vehicles/merit.dff"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "securica.dff",
+      "size": 7316241,
+      "sha256": "b7af9f04957825d77767fb77203bcfce5ae2cbbff8dad48b90c6f33a831525d7",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/vehicles/securica.dff"
     }
   ]
 }

@@ -1,0 +1,630 @@
+{
+  "version": "fef4d53a9f3f",
+  "winter": true,
+  "files": [
+    {
+      "path": "models/txd/megalogo.txd",
+      "size": 1048744,
+      "sha256": "b9b92b71808d87d29f67f4f5bcfceb73f9eb5c059246c7b351205a62a309aa32"
+    },
+    {
+      "path": "models/txd/ml_branding.txd",
+      "size": 185000,
+      "sha256": "b92d7628f22679f5b9746aa8886287522100453e8d015dfd033317fc7d0ec732"
+    },
+    {
+      "path": "models/txd/ml_hud.txd",
+      "size": 1749688,
+      "sha256": "14d291ff5a16059c948e02dec7823a4cf6c3d1573f04af549d9676c27e4ecabf"
+    },
+    {
+      "path": "models/txd/ml_inv.txd",
+      "size": 868520,
+      "sha256": "70c0aff5c8d6975fee70eb53e6ea39bb7b22fa1ebd17ba3716b9569850df123f"
+    },
+    {
+      "path": "models/txd/ml_login.txd",
+      "size": 2877736,
+      "sha256": "79e7851564426ea12f0d0fe0b768505ed1575e2a48b0562bf720be5a0d82ec79"
+    },
+    {
+      "path": "models/txd/ml_phone.txd",
+      "size": 1187368,
+      "sha256": "c95109bd6f8dab7f69c48c6bce7287004df79ce286c5c0877158d2f1bf884547"
+    },
+    {
+      "path": "models/txd/ml_radio.txd",
+      "size": 326952,
+      "sha256": "bad9b5bc821ab4750649464c6b20549ad7e35c95d15b26cd31d1a95abbed4947"
+    },
+    {
+      "path": "models/txd/ml_ui.txd",
+      "size": 662952,
+      "sha256": "a6ed92a31a7a4827819b0e99183a26045b1af053f42e19b26587b982b2e56ef0"
+    },
+    {
+      "path": "models/txd/ml_vehicle_hud.txd",
+      "size": 1428392,
+      "sha256": "d210e62199c434f52d7f1e4b26bb9c27be84ecb98f9c16a53930d1310e27d915"
+    },
+    {
+      "path": "models/txd/ml_wheel.txd",
+      "size": 1563688,
+      "sha256": "782e641d2b271f94bff7719d21cbd847d48eb6fc517ffeeb1b09d980ce385029"
+    },
+    {
+      "path": "models/txd/mlphone.txd",
+      "size": 4194984,
+      "sha256": "be983b6e44c0d6dfe36455d605e20a9accb17b64f0526c2e3a7faf7d883b057e"
+    },
+    {
+      "path": "models/txd/velohost.txd",
+      "size": 262312,
+      "sha256": "f93a829276030d91a7ee72799c431f947530a012b393ba6129c2f9758e4bebc8"
+    },
+    {
+      "path": "models/txd/ml_gift.txd",
+      "size": 1038888,
+      "sha256": "e636a06cdb7b72db296c93c1a1faa5df36b286248f291ca89e1368eac80dfd6c"
+    },
+    {
+      "path": "models/txd/ml_mission.txd",
+      "size": 1019176,
+      "sha256": "fe1dee83f0a49e17327f0bda52680e631317521f93a9d7ce110b719dc7c7eeb6"
+    },
+    {
+      "path": "models/txd/ml_garage.txd",
+      "size": 1022632,
+      "sha256": "798d833d48c3268ba0d16ebd50acb05eff7a636e808f3659802de362fd5d8b19"
+    },
+    {
+      "path": "models/txd/ml_xmas.txd",
+      "size": 1428136,
+      "sha256": "062b1b3c3aa349549cc48679b0a9cee3d876574836d1e62f4abc4be2da7d6c16"
+    },
+    {
+      "path": "models/txd/ml_spin.txd",
+      "size": 18056812,
+      "sha256": "62ea81bfbf6f491b78fd67c8e37df6bbcb11f2fca0e06462a603226033049d22"
+    },
+    {
+      "path": "models/txd/ml_xlogin.txd",
+      "size": 5281288,
+      "sha256": "7b45d388c738614d99fbb4c27bef1b3a7372c6b38cadb9e26b5d1b678f39bc0a"
+    },
+    {
+      "path": "models/txd/ml_xui.txd",
+      "size": 2791944,
+      "sha256": "7b80ac4f92aa9add8925345478467c3895000e6f297483aff475e1a3130e1bb2"
+    },
+    {
+      "path": "models/txd/ml_shop.txd",
+      "size": 2865576,
+      "sha256": "2145ca42a1b6d5283327fa8ea02c2ecbc464a24cb4ccc45efcd7578c430bfb7c"
+    },
+    {
+      "path": "models/txd/ml_mdt.txd",
+      "size": 3387624,
+      "sha256": "abb7c919ba2c83da74a13987e9ec01f99029ea724108a46bb01041b404d5ef6e"
+    },
+    {
+      "path": "models/txd/ml_sky.txd",
+      "size": 4342696,
+      "sha256": "ff4ae5da476553518fe04c9c799d3c433d5450a5e9d1f0aa2bdb610063f7b97d"
+    },
+    {
+      "path": "models/txd/ml_sal.txd",
+      "size": 5708776,
+      "sha256": "548bcf1143cb7c8c8a9c1ac4ef5fedbc1e03cb6d453cc7b93f2ebb24dc17254a"
+    },
+    {
+      "path": "models/txd/ml_park.txd",
+      "size": 4247080,
+      "sha256": "f4c3b81c203c7c5f6d56494d43164fafedf6b3ea81d2227f55fa4b2c4e66b5c7"
+    },
+    {
+      "path": "models/txd/ml_hosp.txd",
+      "size": 6136340,
+      "sha256": "dbd86a512a2e6a1c4b9aaaec5423fd603194121ff2654f891cf9aa34c061c731"
+    },
+    {
+      "path": "models/txd/ml_lspd.txd",
+      "size": 4501108,
+      "sha256": "2d1e3e3b807eba63de39d4482933e1e6e1a06e836894821ff895654bfdc3dfb6"
+    },
+    {
+      "path": "models/txd/ml_dmg.txd",
+      "size": 239272,
+      "sha256": "d95d7fff84e8b64842e5af9b58efb3ac6a75c440aa50da876412dc882d875d22"
+    },
+    {
+      "path": "models/txd/ml_prison.txd",
+      "size": 6453032,
+      "sha256": "f8720bc1f28af4d8c44b7e3b5974e1c7e6309e8bcda2d30aa6870a85ada7943c"
+    },
+    {
+      "path": "models/txd/ml_food.txd",
+      "size": 693160,
+      "sha256": "dc64e56326c3752795f19d9c4f5610b7adb1edff4ac83ada7d16587231b35039"
+    },
+    {
+      "path": "models/txd/ml_plaza.txd",
+      "size": 1623592,
+      "sha256": "939f06110ca179e653d446b7ed5c8d1350d75f5ae042e37ba917cda9f58531cd"
+    },
+    {
+      "path": "models/txd/ml_mine.txd",
+      "size": 3176360,
+      "sha256": "33b3442358b63676f3d43dab274af949cf2427fc188ffa90a6b808d665d1bab0"
+    },
+    {
+      "path": "models/txd/ml_bank.txd",
+      "size": 3090280,
+      "sha256": "f2daac290659d8b9c0d9b51c4c5d968952f8dccfbe18bcc912dec7e571c7b44c"
+    },
+    {
+      "path": "models/txd/ml_pdmech.txd",
+      "size": 6631184,
+      "sha256": "81a74343de7a5d1558dac8dd6bcb49cf0da073dda187e54a94cb1aa0c6c13c18"
+    },
+    {
+      "path": "models/txd/ml_xchar.txd",
+      "size": 8792488,
+      "sha256": "fe7dc714cb73307c2287adcb25d9efde9c54b41302a7f5ec039ce49ea2e12372"
+    },
+    {
+      "path": "models/txd/ml_fgar.txd",
+      "size": 2561704,
+      "sha256": "c53ba448cb17ee139bad3fcfacf35e790288c1f3a7141dd33181aaa35556e105"
+    },
+    {
+      "path": "models/txd/ml_dealer.txd",
+      "size": 11200536,
+      "sha256": "a19ccbd0d1481e6b58048b22d120e242fd0bf9b9f8060c1565114de5533830a7"
+    },
+    {
+      "path": "models/txd/ml_jobs.txd",
+      "size": 3762952,
+      "sha256": "937f9a17537a2f2243601cf1a852faa24abc2bc2db8748406bf9d64e9bf7b3e5"
+    },
+    {
+      "path": "models/txd/ml_dweb.txd",
+      "size": 1234344,
+      "sha256": "e678568f4caf419747e906da4bdb0a87f417c67c6e411e66e5653d4ad396ca9c"
+    },
+    {
+      "path": "models/txd/ml_jewel.txd",
+      "size": 5296336,
+      "sha256": "7c962a614672a800e66591929d023110c5ae940b710d6d6277e8690b43003a33"
+    },
+    {
+      "path": "models/txd/ml_bankui.txd",
+      "size": 1872152,
+      "sha256": "6831e872b5174b7bc07ae6b6eb4f97845df9840efaf7933b10be8fde8197cd3a"
+    }
+  ],
+  "plugins": [
+    {
+      "path": "sampvoice.asi",
+      "size": 3395496,
+      "sha256": "b290356ae21425d1d111056ba7936cf4557a8a4a19445e82fa76bc519e827dcf"
+    },
+    {
+      "path": "vorbisFile.dll",
+      "size": 53760,
+      "sha256": "c33e1bafafd441b42eaa6d322393b9dd700f8a9c13fb2e7780daf49707a46353"
+    },
+    {
+      "path": "vorbisHooked.dll",
+      "size": 65536,
+      "sha256": "a08923479000cec366967fb8259e0920b7aa18859722c7dda1415726bed4774f"
+    },
+    {
+      "path": "MegaEye.asi",
+      "size": 23552,
+      "sha256": "78a28c9deedc1ab4454a7d9ab3cedb03674dbaf8eb6f36a99431d5bd33391a4b"
+    }
+  ],
+  "img": [
+    {
+      "path": "models/gta3.img/enforcer.dff",
+      "size": 3753984,
+      "sha256": "af696942c28942d14b1a03b6241b8906afbc7ea6dc8426914c7719513647e636"
+    },
+    {
+      "path": "models/gta3.img/enforcer.txd",
+      "size": 1710888,
+      "sha256": "9a730eccfbd6d342cabfef794385a6cb5fafea07fdf98ad06e7e7a8542644b02"
+    },
+    {
+      "path": "models/gta3.img/esperant.dff",
+      "size": 628532,
+      "sha256": "03e7506a85fa8a5152d212e4c67e901458d2cf1fb08d5d9caf5216bb0be40fa8"
+    },
+    {
+      "path": "models/gta3.img/esperant.txd",
+      "size": 99368,
+      "sha256": "92283943aa2a260c3515ee22ccde8d9df6c8931a338f4917c946f146130ca8ed"
+    },
+    {
+      "path": "models/gta3.img/fortune.dff",
+      "size": 6805504,
+      "sha256": "a3e13149e30e381b78e1d84245d90c015421bfe6227152b52e4f2eeeb7133371"
+    },
+    {
+      "path": "models/gta3.img/fortune.txd",
+      "size": 572844,
+      "sha256": "464e018ad66b5bbbf751ac0ed6b27152cf8d96f436716985730a3ef9da3a37b3"
+    },
+    {
+      "path": "models/gta3.img/sentinel.dff",
+      "size": 9457664,
+      "sha256": "0ddb45ffb7231ffdc87c8fd2faa43c0864be4a1f9032d5de1d2ca571c0ce51e8"
+    },
+    {
+      "path": "models/gta3.img/sentinel.txd",
+      "size": 110300,
+      "sha256": "d9266d5e67f1d1da625e2c5e0fbc9e9d92ba68dfaf75d5e3be22f9764e8f6741"
+    },
+    {
+      "path": "models/gta3.img/wmymech.dff",
+      "size": 145053,
+      "sha256": "98e81a1ecbe2ab9533b1431110a57263e1076023675f9b93d9b58c471ef643c9"
+    },
+    {
+      "path": "models/gta3.img/wmymech.txd",
+      "size": 262312,
+      "sha256": "a5735d13297503485a80f6f47605930c5d9a2306317cef1aa0bc06ec1bad0aa9"
+    },
+    {
+      "path": "models/gta3.img/army.dff",
+      "size": 3395799,
+      "sha256": "74d5777fdbb9b5014596485863a59d0786bf327f1ba56513cbe9796080ff0593"
+    },
+    {
+      "path": "models/gta3.img/army.txd",
+      "size": 2000296,
+      "sha256": "edea784c4502013ebf9924318eb863f27befb5999485da8ac60530dff2654dc3"
+    },
+    {
+      "path": "models/gta3.img/laemt1.dff",
+      "size": 3395799,
+      "sha256": "76ae42d5c640a21e4aa88f66d8c765e11ba8a52139d9ceddc84ff76b2a4efad4"
+    },
+    {
+      "path": "models/gta3.img/laemt1.txd",
+      "size": 2000296,
+      "sha256": "35f443a172cbf9629950aef7341f4b23a6444be9e75a2bcb75619d02913a80e8"
+    },
+    {
+      "path": "models/gta3.img/lapd1.dff",
+      "size": 3395799,
+      "sha256": "ab546e5d5e17266b718d61ed903cc28a90ec6d69c868591064e5c3e62afebd25"
+    },
+    {
+      "path": "models/gta3.img/lapd1.txd",
+      "size": 2000296,
+      "sha256": "79cc468761e56e9062cbe1d393cf346ec5143722fd2422e260dfff1eabf0b035"
+    },
+    {
+      "path": "models/gta3.img/lvemt1.dff",
+      "size": 3395799,
+      "sha256": "76ae42d5c640a21e4aa88f66d8c765e11ba8a52139d9ceddc84ff76b2a4efad4"
+    },
+    {
+      "path": "models/gta3.img/lvemt1.txd",
+      "size": 2000296,
+      "sha256": "35f443a172cbf9629950aef7341f4b23a6444be9e75a2bcb75619d02913a80e8"
+    },
+    {
+      "path": "models/gta3.img/lvpd1.dff",
+      "size": 3395799,
+      "sha256": "680fde67bc2cccdfdf4c81aadc0460e1b06b5791a45fb0f72cacd8069dd98ac5"
+    },
+    {
+      "path": "models/gta3.img/lvpd1.txd",
+      "size": 2000296,
+      "sha256": "88772a1c22c84834a1e8888a9898c83c8a013f4d9c9f5cb0e01a31615f3b0ffb"
+    },
+    {
+      "path": "models/gta3.img/sfemt1.dff",
+      "size": 3395799,
+      "sha256": "76ae42d5c640a21e4aa88f66d8c765e11ba8a52139d9ceddc84ff76b2a4efad4"
+    },
+    {
+      "path": "models/gta3.img/sfemt1.txd",
+      "size": 2000296,
+      "sha256": "35f443a172cbf9629950aef7341f4b23a6444be9e75a2bcb75619d02913a80e8"
+    },
+    {
+      "path": "models/gta3.img/sfpd1.dff",
+      "size": 3395799,
+      "sha256": "ab546e5d5e17266b718d61ed903cc28a90ec6d69c868591064e5c3e62afebd25"
+    },
+    {
+      "path": "models/gta3.img/sfpd1.txd",
+      "size": 2000296,
+      "sha256": "79cc468761e56e9062cbe1d393cf346ec5143722fd2422e260dfff1eabf0b035"
+    },
+    {
+      "path": "models/gta3.img/swat.dff",
+      "size": 3395799,
+      "sha256": "ba3db5780e23c721fd0a86fe30205252fa233ed1b85174a4b644d0514a11b8b5"
+    },
+    {
+      "path": "models/gta3.img/swat.txd",
+      "size": 2000296,
+      "sha256": "b35004bb7a9494ce99e4e783c12282b47da15ba5a04fd0ac0cec9bd20a25cbdd"
+    },
+    {
+      "path": "models/gta3.img/wmoice.dff",
+      "size": 3452823,
+      "sha256": "4aa6a69d2980bfcd926bd8bd2afd2ed42d14d21b4a08d76e348ccfcd6b15857b"
+    },
+    {
+      "path": "models/gta3.img/wmoice.txd",
+      "size": 2000296,
+      "sha256": "c3e713040bac70e0ab0e34195c411720cafc4437273363ac8052d9b3f3c4578a"
+    },
+    {
+      "path": "models/gta3.img/dnb1.dff",
+      "size": 1983535,
+      "sha256": "711a45815f42a0cc9092a2873b3140ecd09ba9a5f76fe338c84f472ba4574302"
+    },
+    {
+      "path": "models/gta3.img/dnb1.txd",
+      "size": 1020576,
+      "sha256": "9665a3f0ce7c0deec764a8c52d418ef0bf512df6818e53a5225a562be7051f8d"
+    },
+    {
+      "path": "models/gta3.img/ambulan.dff",
+      "size": 7559168,
+      "sha256": "a266a36a31188d479bf6ea5aa9d32edddc00ef4a1d05b7a3b144b2fa655a5305"
+    },
+    {
+      "path": "models/gta3.img/ambulan.txd",
+      "size": 2999976,
+      "sha256": "7a612872babbb2f3e98596117984399a7db83a27ab3fcb05f73feb9f33dd3c3b"
+    },
+    {
+      "path": "models/gta3.img/dnb2.dff",
+      "size": 3322392,
+      "sha256": "7fbfa7051dfce1b2ce2c49bffdc2a38a2c24e72e950e93ae4a3ba59be6f494e7"
+    },
+    {
+      "path": "models/gta3.img/dnb2.txd",
+      "size": 856156,
+      "sha256": "38830cb1681ca53946d0005c7698dc05c8485cad585856ba36eb55ff29c6433c"
+    },
+    {
+      "path": "models/gta3.img/dnb3.dff",
+      "size": 1132775,
+      "sha256": "06acdad6659bad09e26e78f5a87f78cf02d1d05523f1781873cb44ce901afc25"
+    },
+    {
+      "path": "models/gta3.img/dnb3.txd",
+      "size": 684760,
+      "sha256": "ffa79e0d97e428e5dea9bd01b1f4b57e2b9ff955d55a64fe71b24394c13e2e27"
+    },
+    {
+      "path": "models/gta3.img/triada.dff",
+      "size": 885436,
+      "sha256": "98a01a27cc6a8ff3c8d283ccb8aa7f76d889d62239b0899b3b9c0af21ba89b00"
+    },
+    {
+      "path": "models/gta3.img/triada.txd",
+      "size": 533760,
+      "sha256": "57d69e79aad5410a7da29f46f887a23beec8278d1afcb043b2752dbc00f17a5f"
+    },
+    {
+      "path": "models/gta3.img/triadb.dff",
+      "size": 1426515,
+      "sha256": "46c2ccc174e3897f45fe610fadcbcf38300a077ff5a4caf919d24d7917e1d0d5"
+    },
+    {
+      "path": "models/gta3.img/triadb.txd",
+      "size": 1047492,
+      "sha256": "0603b1da7be177539f6e9b912a8ce54a79295e4634923c3cf0d3d4413b5bca39"
+    },
+    {
+      "path": "models/gta3.img/triboss.dff",
+      "size": 3745967,
+      "sha256": "f390cd85f4fec1856bc2735f6129190b752bdb1941a8466c51c4aa7242a5f283"
+    },
+    {
+      "path": "models/gta3.img/triboss.txd",
+      "size": 607188,
+      "sha256": "76e7a66bc69f9e21dc1d1bcfdb69484fb3be916bcbadc81f02a48a35de085f61"
+    },
+    {
+      "path": "models/gta3.img/faggio.dff",
+      "size": 722818,
+      "sha256": "dc5a70abbc20059cc78704e32ddf63a1add235333e9665fdd4822301a0c5552c"
+    },
+    {
+      "path": "models/gta3.img/faggio.txd",
+      "size": 229928,
+      "sha256": "dd4f039d408a82c932bc43f702f678f06b2bb1fd4c7ff26c73ffe8d168f4fbae"
+    },
+    {
+      "path": "models/gta3.img/infernus.dff",
+      "size": 6178915,
+      "sha256": "bd53179ac9117db5a55db46566e696946d63621f33d0188a77e1f6a6ba07e13d"
+    },
+    {
+      "path": "models/gta3.img/infernus.txd",
+      "size": 3791912,
+      "sha256": "ab58bae9b49d1c67ef7ec3ef4914dd0f14b72792c48da801d6143787171c2796"
+    },
+    {
+      "path": "models/gta3.img/solair.dff",
+      "size": 8113673,
+      "sha256": "5902eb8b9a0ab3b77a08dbae731ee13423d8cfff7636ee79ef609e65a2db96b9"
+    },
+    {
+      "path": "models/gta3.img/solair.txd",
+      "size": 1756604,
+      "sha256": "ec74954f2073842a677c1b33772ab517de31ded3905cd764029f5e97b9614c13"
+    },
+    {
+      "path": "models/gta3.img/fcr900.dff",
+      "size": 4518413,
+      "sha256": "18bb06db584735714aba6b2a7da20da1e92c3d5386a1f3d9e05bc867bf186ef3"
+    },
+    {
+      "path": "models/gta3.img/fcr900.txd",
+      "size": 2685176,
+      "sha256": "e0cf11803e3f2493733a967ed0a1a4d2f1deef85f0a2af7b8ebd5123a56013df"
+    },
+    {
+      "path": "models/gta3.img/merit.dff",
+      "size": 15933382,
+      "sha256": "ac737dd3806cedd8624c9c16422aa40ab183674babb53a2d69a4228dc0ca3193"
+    },
+    {
+      "path": "models/gta3.img/merit.txd",
+      "size": 4593904,
+      "sha256": "03362cbd0b87130cda286f4122465773785f140d87d9ee2fdcfc729e4bde60ab"
+    },
+    {
+      "path": "models/gta3.img/copcarvg.dff",
+      "size": 7316241,
+      "sha256": "b7af9f04957825d77767fb77203bcfce5ae2cbbff8dad48b90c6f33a831525d7"
+    },
+    {
+      "path": "models/gta3.img/copcarvg.txd",
+      "size": 1659624,
+      "sha256": "61a5d34843dea7ce4b27af00e272f08af11e7d6a116a294a00830a5c2e7a214b"
+    }
+  ],
+  "allow": [
+    {
+      "name": "modloader.asi",
+      "sha256": "9354beb050850fb4c5188e45241d0aa661b6994b9353064ff1ade90d7aa5fcd8"
+    },
+    {
+      "name": "MegaLife_Sens.lua (older version)",
+      "sha256": "35758eb7f6c29a82973390d6ce47007c69194d49ca7fd6fe79b753b2dd2374e0"
+    },
+    {
+      "name": "MegaLife_Sens.lua (older version)",
+      "sha256": "dff64d99c12f7ee75a280df5e9f3a70b66093dc8002674af7eb9fc2c96856b41"
+    },
+    {
+      "name": "MegaLife_Sens.lua (older version)",
+      "sha256": "84df0b7cd2252fd94a8ca0c16ce97ebda02a0f0c11dffbb809fbaedd0073ba06"
+    },
+    {
+      "name": "MegaLife_Sens.lua (older version)",
+      "sha256": "cc0028a838eaf808237a4332bacca82eb23095492fe6433937c5d8a393982498"
+    },
+    {
+      "name": "MegaLife_Guard.lua (older version)",
+      "sha256": "0865d74af74589816c099a81f1e9dc60b6da282954939002b7b9c041119158a6"
+    },
+    {
+      "name": "MegaLife_Guard.lua (older version)",
+      "sha256": "16cdbfd3cedf938dc06c5a6971ea09043052cf27e2eb0b24cc0a70126e0bd6a8"
+    },
+    {
+      "name": "MegaLife_Tab.lua v1",
+      "sha256": "b08ddf8a69859d83514fcb3cc5d4403f1f56a89851da1ffb0d84e0c2d80b00a2"
+    },
+    {
+      "name": "MegaLife_Tab.lua v2",
+      "sha256": "a877ca444565710bf9bd136de085120b90683aaf25c903585c5cd1803d5d8a30"
+    },
+    {
+      "name": "MegaLife_Tab.lua v3",
+      "sha256": "d5f3664dc38c76f8f129dad3170a719610dad99c588b2cc0568f3c49073524aa"
+    },
+    {
+      "name": "MegaLife_Tab.lua v4",
+      "sha256": "6fbfb11260b5ed861a42bf7365927d385c02ca026bcb310391920a71d834d2a3"
+    }
+  ],
+  "pack": {
+    "url": "",
+    "mirror": "",
+    "sha256": "d48f89a0cd851fd172b634ac1627fc011ca935bc6b158bf579ae7fa00d8a0052",
+    "size": 95054645
+  },
+  "launcher": {
+    "build": 8,
+    "version": "1.0.7",
+    "force": true,
+    "url": "https://cdn.mega-life.top/MegaLifeLauncher.exe",
+    "mirror": "",
+    "sha256": "5baeab5f5d3f6990c161dbfd63ad0d3e726fe4d0f719548462db4ec317ee701c"
+  },
+  "allow_dirs": [
+    "cleo",
+    "moonloader",
+    "SAMPFUNCS"
+  ],
+  "tiers": [
+    {
+      "id": "low",
+      "name": "Low",
+      "enabled": true,
+      "size_label": "274 MB",
+      "description": "Light pack for older PCs and laptops: SA-MP 0.3.7, CLEO, MoonLoader, FPS boost.",
+      "url": "https://cdn.mega-life.top/client.zip",
+      "mirror": "",
+      "sha256": "f24d1c53c693c1010f51f9acbbe88b494ef5e2dd087b385246940041fe2eff48",
+      "size": 287154809,
+      "version": "5",
+      "integrity_url": "https://cdn.mega-life.top/integrity.json"
+    },
+    {
+      "id": "medium",
+      "name": "Medium",
+      "enabled": true,
+      "size_label": "475 MB",
+      "description": "Better textures and roads, for most PCs: SA-MP 0.3.7, CLEO, MoonLoader, modloader, FPS boost.",
+      "url": "https://cdn.mega-life.top/MEDUIM.zip",
+      "mirror": "",
+      "sha256": "5322ae29c231cac33c0f0340e4b99d381b7325065e31dfe2e66f8b8b05c6b862",
+      "size": 498258712,
+      "version": "4",
+      "integrity_url": "https://raw.githubusercontent.com/dragarboucha-bit/MegaLife-pc-Launcher-verison/main/integrity_medium.json"
+    },
+    {
+      "id": "high",
+      "name": "High",
+      "enabled": false,
+      "size_label": "",
+      "description": "Best textures and effects, for strong PCs.",
+      "url": "",
+      "mirror": "",
+      "sha256": "",
+      "size": 0,
+      "version": "",
+      "integrity_url": ""
+    }
+  ],
+  "admin_sha256": [
+    "9a91872b75c09dbeed81746652738ba9b20326eef780d2786da57a78d7f5f2a9"
+  ],
+  "early_open": true,
+  "scripts": [
+    {
+      "path": "moonloader/MegaLife_Tab.lua",
+      "size": 8126,
+      "sha256": "42b234a32e85e60e810b40263fb7cae8df9a30373aa2c0de73d6a7fe45c00e32"
+    },
+    {
+      "path": "moonloader/MegaLife_AltTabFix.lua",
+      "size": 2582,
+      "sha256": "1b596bd951365942af53a12da39d55fb23697e072e1e12add2b59bf9aefdfe8a"
+    }
+  ],
+  "early_launcher": {
+    "build": 14,
+    "version": "1.2.0",
+    "force": true,
+    "url": "https://cdn.mega-life.top/MegaLife_EarlyAccess.exe",
+    "mirror": "",
+    "sha256": "563524eb97cb2f14d3b13d89501b77bb2c39ee21266995110c9606fe50deb235"
+  }
+}

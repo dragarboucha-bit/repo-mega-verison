@@ -1,5 +1,5 @@
 {
-  "version": 60,
+  "version": 61,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -402,6 +402,30 @@
       "size": 1872152,
       "sha256": "6831e872b5174b7bc07ae6b6eb4f97845df9840efaf7933b10be8fde8197cd3a",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_bankui.txd"
+    },
+    {
+      "path": "models/txd/ml_grafa.txd",
+      "size": 1748240,
+      "sha256": "c9358dbb4a793f8823821144dba3973425efc1b6516cf54694a50c960eb23d00",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gang1/ml_grafa.txd"
+    },
+    {
+      "path": "models/txd/ml_grafb.txd",
+      "size": 1748240,
+      "sha256": "4556ee323243a483d2f6f8887d3043bb654ef9b9f6e5d3822aa4813670b23a7f",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gang1/ml_grafb.txd"
+    },
+    {
+      "path": "models/txd/ml_grafl.txd",
+      "size": 2764312,
+      "sha256": "fcf58a1f92a0471593070cdcacc261c72c999dab69fe3132e051802c414d6bef",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gang1/ml_grafl.txd"
+    },
+    {
+      "path": "models/txd/ml_locker.txd",
+      "size": 1732520,
+      "sha256": "15a040266ba618da11ad50221e5ed4fa60ea22b734535681ff1d0c8e8185b70b",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gang1/ml_locker.txd"
     }
   ],
   "packs": {},

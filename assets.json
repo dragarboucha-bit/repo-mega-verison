@@ -1,5 +1,5 @@
 {
-  "version": 58,
+  "version": 59,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -124,20 +124,20 @@
     {
       "path": "models/txd/lapd1.txd",
       "size": 1748132,
-      "sha256": "7add295efe4ada87415514f13047c03a87a83afcfaf92b6dd1472bdd1dd9a5dc",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/uniform3/lapd1.txd"
+      "sha256": "58089783a7e5d33b7b36adc50255c4a18aba20d8b2cbf31e4f9a1bd76261bd6c",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/uniform4/lapd1.txd"
     },
     {
       "path": "models/txd/sfpd1.txd",
       "size": 1748132,
-      "sha256": "7add295efe4ada87415514f13047c03a87a83afcfaf92b6dd1472bdd1dd9a5dc",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/uniform3/lapd1.txd"
+      "sha256": "58089783a7e5d33b7b36adc50255c4a18aba20d8b2cbf31e4f9a1bd76261bd6c",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/uniform4/lapd1.txd"
     },
     {
       "path": "models/txd/swat.txd",
       "size": 1748132,
-      "sha256": "0cf674f77393d14c5be95217ab9fe410f5baa9e683226d3da62cb2673ef627e7",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/uniform3/swat.txd"
+      "sha256": "5462ac17e2c90786d1b0d511b65c95989d3f912398ade2a1bdb39aa573d4b47e",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/uniform4/swat.txd"
     },
     {
       "path": "models/txd/army.txd",
@@ -430,23 +430,23 @@
     {
       "archive": "texdb/gta3.img",
       "name": "lapd1.dff",
-      "size": 1141403,
-      "sha256": "11e61daf56fb958492ce55fe22293c459eee8995c5c2f621060626d784467f49",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/uniform3/lapd1.dff"
+      "size": 1147491,
+      "sha256": "a4d1662ea277985a0d07e3069f5ca313b21fc97dba6e24137da2b348f050aa15",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/uniform4/lapd1.dff"
     },
     {
       "archive": "texdb/gta3.img",
       "name": "sfpd1.dff",
-      "size": 1141403,
-      "sha256": "11e61daf56fb958492ce55fe22293c459eee8995c5c2f621060626d784467f49",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/uniform3/lapd1.dff"
+      "size": 1147491,
+      "sha256": "a4d1662ea277985a0d07e3069f5ca313b21fc97dba6e24137da2b348f050aa15",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/uniform4/lapd1.dff"
     },
     {
       "archive": "texdb/gta3.img",
       "name": "swat.dff",
-      "size": 1112503,
-      "sha256": "170252cf84e327c0f3d6e8a7f7054c0714c70cf6159db33b5e012e6d1111ced0",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/uniform3/swat.dff"
+      "size": 1128911,
+      "sha256": "44a236064d2d9f15716e693cbec8d070b634f9a66d4103980478842a6016e6ae",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/uniform4/swat.dff"
     },
     {
       "archive": "texdb/gta3.img",

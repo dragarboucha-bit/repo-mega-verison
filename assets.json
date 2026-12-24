@@ -1,5 +1,5 @@
 {
-  "version": 66,
+  "version": 67,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -666,6 +666,12 @@
       "size": 2695976,
       "sha256": "a57b2297653620709786161ce4223e83b67d0b4a232c1c2597ed0bf6854ee9cb",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_heist.txd"
+    },
+    {
+      "path": "models/txd/ml_store.txd",
+      "size": 3819816,
+      "sha256": "9dbc9406450604bd12e3b6ef1709508bcb78c77bf3a6837e146faf7501c6852f",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_store.txd"
     }
   ],
   "packs": {},

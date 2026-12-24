@@ -1,5 +1,5 @@
 {
-  "version": 65,
+  "version": 66,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -440,12 +440,6 @@
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gang3/ml_tag.txd"
     },
     {
-      "path": "models/txd/ml_gangx.txd",
-      "size": 4377488,
-      "sha256": "4c27f342585f64ca95f6f02dac291df6fece9bba6a313bf4d4d63a18f1fd7ba3",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ganghq/ml_gangx.txd"
-    },
-    {
       "path": "models/txd/ml_ghgr.txd",
       "size": 1020496,
       "sha256": "7453bd2b379a19a84445f9be63982e010c109510213f03e44aef5d0c7fb88024",
@@ -660,6 +654,18 @@
       "size": 1398600,
       "sha256": "be4ccc2bc52735c4202062036212d9640147dd93d884b3298796d289ec8402be",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins/jizzy.txd"
+    },
+    {
+      "path": "models/txd/ml_gangx.txd",
+      "size": 3808632,
+      "sha256": "9152976bbfc893599306a5729e47f46b4506a145857386972ce44f08ba40c8a0",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ganghq/ml_gangx.txd"
+    },
+    {
+      "path": "models/txd/ml_heist.txd",
+      "size": 2695976,
+      "sha256": "a57b2297653620709786161ce4223e83b67d0b4a232c1c2597ed0bf6854ee9cb",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_heist.txd"
     }
   ],
   "packs": {},

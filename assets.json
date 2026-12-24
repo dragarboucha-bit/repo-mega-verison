@@ -1349,6 +1349,13 @@
       "size": 213862,
       "sha256": "ed8f746fd9fcf3c3293e49ddf97716ef917f32661ae12804ca40e2b38f7d7ecc",
       "txd": "models/txd/infernus.txd"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "nrg500.dff",
+      "size": 198401,
+      "sha256": "a0289f2b288f1e74f6d6f40d7a8aff46800f843b37c8773abcc70a27e48d2a42",
+      "txd": "models/txd/nrg500.txd"
     }
   ]
 }

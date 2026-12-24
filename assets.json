@@ -1,5 +1,5 @@
 {
-  "version": 74,
+  "version": 75,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -690,6 +690,12 @@
       "size": 1912616,
       "sha256": "1385578882e30ce5b0d754006d9585e09bd278ddd70e8a1c9ac986f20fea47c2",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/paintball1/ml_pbui.txd"
+    },
+    {
+      "path": "models/txd/ml_hospx.txd",
+      "size": 1668744,
+      "sha256": "99fdfff425a08511498867f258344647da338c1a6ef932a2d7c8c6ef0df32553",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/hospext1/ml_hospx.txd"
     }
   ],
   "packs": {},

@@ -1,5 +1,15 @@
 Mega Life Roleplay Mobile
 
+Beta 0.1.98
+- Fixed: game closing while it loads on phones whose graphics driver refuses a shader (signal 4 / SIGTRAP)
+- Fixed: possible crash when another player shoots someone near you
+- Fixed: possible crash with the text over heads (/me, /do, shout)
+- Fixed: possible crash when closing list menus, with actors, object textures and full object lists
+- Fixed: memory growing while TAB is open
+- Fixed: tuning parts missing on cars, texts missing on some signs
+- Less work every frame (sight tests after shooting, signs, FPS counter)
+- Crash report: one report instead of many, and a SHARE button when the game closes before the server
+
 v1.0
 - New Mega Life launcher design (Home + Settings)
 - Live server status, ping and player count

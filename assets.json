@@ -1,5 +1,5 @@
 {
-  "version": 68,
+  "version": 69,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -1060,6 +1060,276 @@
       "size": 855479,
       "sha256": "368c1bbee533eee6d4ac561384d880d8b07f3fec3f1680789a909e219e947c0b",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/jizzy.dff"
+    }
+  ],
+  "files2": [
+    {
+      "path": "MegaModels/ml_gs30.dff",
+      "size": 781171,
+      "sha256": "94a343377684d8ea3bca110c92dde7ab91077362e6264c35b47661b8ec608950",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/ryder.dff"
+    },
+    {
+      "path": "models/txd/ml_gs30.txd",
+      "size": 1748132,
+      "sha256": "b0a8928197655631af124d405df22edc02d6cf023bdb384c2ea8f0595e8173f2",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/ryder.txd"
+    },
+    {
+      "path": "MegaModels/ml_gs31.dff",
+      "size": 918443,
+      "sha256": "677232dc436d9b96fe61671dc1009b88301de7186a533763947c863aa26bd3f3",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/sweet.dff"
+    },
+    {
+      "path": "models/txd/ml_gs31.txd",
+      "size": 1748132,
+      "sha256": "8d399c1d2c95576157f872abe9e7d365d3451b231b29c54ff286460dc818d5a4",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/sweet.txd"
+    },
+    {
+      "path": "MegaModels/ml_gs32.dff",
+      "size": 728159,
+      "sha256": "cbcf73580618898e75a83054c3a09ea261bad7b543582a00750914ff5265a6c9",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/smoke.dff"
+    },
+    {
+      "path": "models/txd/ml_gs32.txd",
+      "size": 1398456,
+      "sha256": "5aa58121c6dcc4e9a3a83b56a7ee21fed8295bd62c1e3ca8ac3f52d54b92fe36",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/smoke.txd"
+    },
+    {
+      "path": "MegaModels/ml_gs33.dff",
+      "size": 906647,
+      "sha256": "51dc11697ed8e9de7b80a6b0a4e2807dc236ba9c8dc5fe2aed4586b62c0378ef",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/smokev.dff"
+    },
+    {
+      "path": "models/txd/ml_gs33.txd",
+      "size": 1398456,
+      "sha256": "63d2b528f55e552d48f0779d0b69ddccb22b85ba2cca0603684245595f611417",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/smokev.txd"
+    },
+    {
+      "path": "MegaModels/ml_gs34.dff",
+      "size": 742851,
+      "sha256": "deb8b6e5001242faf8844dc7d766407bbf6d85567e515cace53c1d84dcadd4b6",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/dwayne.dff"
+    },
+    {
+      "path": "models/txd/ml_gs34.txd",
+      "size": 1748132,
+      "sha256": "1a670bbe462232039271856f4dccfbce5e3dbf5617ab8f18a70930d62a665089",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/dwayne.txd"
+    },
+    {
+      "path": "MegaModels/ml_gs35.dff",
+      "size": 879511,
+      "sha256": "964debe1df24b27b05763f31eb0982d2b274bb28b149dd9df183963c53e2ef51",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/ryder3.dff"
+    },
+    {
+      "path": "models/txd/ml_gs35.txd",
+      "size": 1748132,
+      "sha256": "dc59c03ea1c1eaf63d0fee3c1fd3fac970c00f5d09d32d7f82fe8a97f5ae795c",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/ryder3.txd"
+    },
+    {
+      "path": "MegaModels/ml_gs36.dff",
+      "size": 803663,
+      "sha256": "db10fc8019809b4d9d611944c7397abc82604afe060fc5eca334eb76ace7541f",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/cesar.dff"
+    },
+    {
+      "path": "models/txd/ml_gs36.txd",
+      "size": 1398456,
+      "sha256": "01de98e7930b7908a1f5b7ca5d25539be9ff92ff0ac71c58263ba60df16ca37c",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/cesar.txd"
+    },
+    {
+      "path": "MegaModels/ml_gs37.dff",
+      "size": 781235,
+      "sha256": "333a27debedf1f1a18eb7a362f1fc0a10c3330ee86bb7e0382543320034e1299",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/ogloc.dff"
+    },
+    {
+      "path": "models/txd/ml_gs37.txd",
+      "size": 1398456,
+      "sha256": "877c7ac45ce986ece89c26f2ca6a57de6d2ad091293711af71584cc3ced65b12",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/ogloc.txd"
+    },
+    {
+      "path": "MegaModels/ml_gs38.dff",
+      "size": 727691,
+      "sha256": "af7e5afe46970335df7e71b77607784375de15bb4db39c056cb19ec9f272da37",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/zero.dff"
+    },
+    {
+      "path": "models/txd/ml_gs38.txd",
+      "size": 1398456,
+      "sha256": "33b3c4fd7748088d48f52ab98a7da3e3e5920d8d6086e5aebe82b17ecb19b83a",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/zero.txd"
+    },
+    {
+      "path": "MegaModels/ml_gs39.dff",
+      "size": 944123,
+      "sha256": "fe6b1a1cb36b4b45098279b1e0f3b66b3f3522cc1adebae28c2adb133bed4844",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/paul.dff"
+    },
+    {
+      "path": "models/txd/ml_gs39.txd",
+      "size": 1748132,
+      "sha256": "866b924356746d3d18b9b644c95122fb39fef4d833553ed0f4e1bf074d0af214",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/paul.txd"
+    },
+    {
+      "path": "MegaModels/ml_gs40.dff",
+      "size": 861703,
+      "sha256": "634c29b1e6daf8adbde406b40e3c27b86026000d98ae0fe095d6cb0ea7664e41",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/forelli.dff"
+    },
+    {
+      "path": "models/txd/ml_gs40.txd",
+      "size": 1748132,
+      "sha256": "5aefe274aa7930ed4db5a12542b73075ceae52356a761406d8a2181bc49a0fa9",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/forelli.txd"
+    },
+    {
+      "path": "MegaModels/ml_gs41.dff",
+      "size": 912079,
+      "sha256": "c76941c1ada30ac0dab48e5650604ee45ca095a8efdeb6b0d0a0c09d69e47398",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/torino.dff"
+    },
+    {
+      "path": "models/txd/ml_gs41.txd",
+      "size": 1748132,
+      "sha256": "5215e5fad13774c37c0d2a735052ff0d958100cbefb9bfe3a322e3af15a5602d",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/torino.txd"
+    },
+    {
+      "path": "MegaModels/ml_gs42.dff",
+      "size": 977055,
+      "sha256": "9a39a9e94e1d47d015342d3c237cdb73841fe2f2751b758ed510a110ece5f0f8",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/rose.dff"
+    },
+    {
+      "path": "models/txd/ml_gs42.txd",
+      "size": 1748132,
+      "sha256": "b588dab85be34ce1b0da70020a8b88abe9d981673474a72c62a0f42186c8fbc7",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/rose.txd"
+    },
+    {
+      "path": "MegaModels/ml_gs43.dff",
+      "size": 855479,
+      "sha256": "368c1bbee533eee6d4ac561384d880d8b07f3fec3f1680789a909e219e947c0b",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/jizzy.dff"
+    },
+    {
+      "path": "models/txd/ml_gs43.txd",
+      "size": 1398456,
+      "sha256": "dcc324e4ba58816231eb9c903613fb2a2c5b571bdb6c847b404ee3a34ae038b5",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/jizzy.txd"
+    }
+  ],
+  "restore": [
+    {
+      "archive": "texdb/gta3.img",
+      "name": "ryder.dff",
+      "size": 93318,
+      "sha256": "6a8ee5e7d62c1a4ce6e98548a89c20a5feaa6d3eb1abf8f205622f51a54e8a83",
+      "txd": "models/txd/ryder.txd"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "sweet.dff",
+      "size": 88443,
+      "sha256": "05fdcf64ba52436ed12ce3d573d0646375382ca4f7de9d21dd0866e7fc56c569",
+      "txd": "models/txd/sweet.txd"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "smoke.dff",
+      "size": 90507,
+      "sha256": "47a686d229165decf92f0e75fc794c89136924cfd4fc36a2575076c910ae619f",
+      "txd": "models/txd/smoke.txd"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "smokev.dff",
+      "size": 111929,
+      "sha256": "5de674f7eedebf85ad942ac4c19bc55fa2b5ac228428ae94ea27fa8d1d2d0b5f",
+      "txd": "models/txd/smokev.txd"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "dwayne.dff",
+      "size": 103531,
+      "sha256": "8ce50f8cb4dcdba85b1b379d6faae2db2a93fead43b04df2eaf323e180efe6e4",
+      "txd": "models/txd/dwayne.txd"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "ryder3.dff",
+      "size": 85958,
+      "sha256": "68d4f57f8699b81b8fb7249fb53b0aa541058dc544e806317992f7c7fb872679",
+      "txd": "models/txd/ryder3.txd"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "cesar.dff",
+      "size": 93759,
+      "sha256": "387ca21e599529e162eca4ac2f5804e5d890c84c967845f974b942d36c7549ac",
+      "txd": "models/txd/cesar.txd"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "ogloc.dff",
+      "size": 91815,
+      "sha256": "755ccbb306face37df32349b855134021d4ef1c71ebbfa34769021e2f6621e09",
+      "txd": "models/txd/ogloc.txd"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "zero.dff",
+      "size": 118697,
+      "sha256": "7f4d9d7b085229ada3dd1e3377f7b6bfa952d8d4a8e0ec1236c58b73c36cf3f6",
+      "txd": "models/txd/zero.txd"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "paul.dff",
+      "size": 81446,
+      "sha256": "123d036b62282babf2dc2fe5238a843fd656925766298444d7ff5b2e221f5dc5",
+      "txd": "models/txd/paul.txd"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "forelli.dff",
+      "size": 74241,
+      "sha256": "9447af5e913fc01cc31651b781b4937c60c43551b821d2fe74054e3774306f4d",
+      "txd": "models/txd/forelli.txd"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "torino.dff",
+      "size": 95663,
+      "sha256": "d6d8f7607b199ae5fa5b679f26dc19598bb3876864feb88bc1b7531a4e8397e5",
+      "txd": "models/txd/torino.txd"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "rose.dff",
+      "size": 109449,
+      "sha256": "563fcbf4ec6fb159e820919964618bf295ce569bcbbb49f5ab50debe8eb69680",
+      "txd": "models/txd/rose.txd"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "jizzy.dff",
+      "size": 99661,
+      "sha256": "c464bf01f41ecdf78fe16db7c0df270f56eb17df4f7564daca688ba8e3c9cfa6",
+      "txd": "models/txd/jizzy.txd"
     }
   ]
 }

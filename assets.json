@@ -1,5 +1,5 @@
 {
-  "version": 72,
+  "version": 73,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -653,7 +653,7 @@
       "path": "models/txd/jizzy.txd",
       "size": 1398456,
       "sha256": "0c4b33e4461febb598551de8c0a3650e1124009863c6e6d21dc2daefbe0b1d13",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins6/jizzy.txd"
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins7/jizzy.txd"
     },
     {
       "path": "models/txd/ml_gangx.txd",
@@ -672,6 +672,12 @@
       "size": 3819816,
       "sha256": "9dbc9406450604bd12e3b6ef1709508bcb78c77bf3a6837e146faf7501c6852f",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/ui/ml_store.txd"
+    },
+    {
+      "path": "models/txd/ml_weap.txd",
+      "size": 328232,
+      "sha256": "fc893a4010f52c9e98720f1b7a379aa83d081bf8689d721249df2e7cc61ac11b",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/weapons7/ml_weap.txd"
     }
   ],
   "packs": {},
@@ -1058,8 +1064,8 @@
       "archive": "texdb/gta3.img",
       "name": "jizzy.dff",
       "size": 695855,
-      "sha256": "4c286f8e4854fb1bda2146cd887d844f245c247becae20503fa29449f6294f4b",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins6/jizzy.dff"
+      "sha256": "bfa1f135420f0a7ca6dc38d5b996e1c2c61f6ccb46f55095df67683c59557eac",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins7/jizzy.dff"
     }
   ],
   "files2": [
@@ -1222,14 +1228,14 @@
     {
       "path": "MegaModels/ml_gs43.dff",
       "size": 695855,
-      "sha256": "4c286f8e4854fb1bda2146cd887d844f245c247becae20503fa29449f6294f4b",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins6/jizzy.dff"
+      "sha256": "bfa1f135420f0a7ca6dc38d5b996e1c2c61f6ccb46f55095df67683c59557eac",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins7/jizzy.dff"
     },
     {
       "path": "models/txd/ml_gs43.txd",
       "size": 1398456,
       "sha256": "0c4b33e4461febb598551de8c0a3650e1124009863c6e6d21dc2daefbe0b1d13",
-      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins6/jizzy.txd"
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins7/jizzy.txd"
     },
     {
       "path": "MegaModels/ml_lambo.dff",
@@ -1242,6 +1248,30 @@
       "size": 3791912,
       "sha256": "ab58bae9b49d1c67ef7ec3ef4914dd0f14b72792c48da801d6143787171c2796",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/vehicles/infernus.txd"
+    },
+    {
+      "path": "MegaModels/ml_wthorn.dff",
+      "size": 357240,
+      "sha256": "3964a761d890fa63227ecd9e68b33adc1e3ea33229302ce58af2b1ea76adee07",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/weapons7/ml_wthorn.dff"
+    },
+    {
+      "path": "models/txd/ml_wthorn.txd",
+      "size": 174956,
+      "sha256": "dfa97264b9523d614365995e325e0f7bbc728d0cdac9ca8edf6b398c61f0fc0d",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/weapons7/ml_wthorn.txd"
+    },
+    {
+      "path": "MegaModels/ml_woath.dff",
+      "size": 92224,
+      "sha256": "9842e675d2300d1e8f8c717d4db413cda83f2b743d7b94fe5e2386ccc6773d52",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/weapons7/ml_woath.dff"
+    },
+    {
+      "path": "models/txd/ml_woath.txd",
+      "size": 174956,
+      "sha256": "60234c4d96d03f7770b734654d084fa33b0415a1c236f2d5f1255341bf410ea7",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/weapons7/ml_woath.txd"
     }
   ],
   "restore": [

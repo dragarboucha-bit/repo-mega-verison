@@ -1,5 +1,5 @@
 {
-  "version": 69,
+  "version": 70,
   "files": [
     {
       "path": "models/txd/mlphone.txd",
@@ -1230,6 +1230,18 @@
       "size": 1398456,
       "sha256": "dcc324e4ba58816231eb9c903613fb2a2c5b571bdb6c847b404ee3a34ae038b5",
       "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/gangskins5/jizzy.txd"
+    },
+    {
+      "path": "MegaModels/ml_lambo.dff",
+      "size": 6178915,
+      "sha256": "bd53179ac9117db5a55db46566e696946d63621f33d0188a77e1f6a6ba07e13d",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/vehicles/infernus.dff"
+    },
+    {
+      "path": "models/txd/ml_lambo.txd",
+      "size": 3791912,
+      "sha256": "ab58bae9b49d1c67ef7ec3ef4914dd0f14b72792c48da801d6143787171c2796",
+      "url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/mods/vehicles/infernus.txd"
     }
   ],
   "restore": [
@@ -1330,6 +1342,13 @@
       "size": 99661,
       "sha256": "c464bf01f41ecdf78fe16db7c0df270f56eb17df4f7564daca688ba8e3c9cfa6",
       "txd": "models/txd/jizzy.txd"
+    },
+    {
+      "archive": "texdb/gta3.img",
+      "name": "infernus.dff",
+      "size": 213862,
+      "sha256": "ed8f746fd9fcf3c3293e49ddf97716ef917f32661ae12804ca40e2b38f7d7ecc",
+      "txd": "models/txd/infernus.txd"
     }
   ]
 }

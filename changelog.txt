@@ -1,5 +1,8 @@
 Mega Life Roleplay Mobile
 
+Beta 0.1.101
+- Fixed: GTA vehicles and skins (ambulance, police, medics...) show the GTA model again on every phone; the custom ones keep their own numbers
+
 Beta 0.1.100
 - Fixed: game closing when a custom bike (Booster, BMW...) comes near you
 - Fixed: crash report when you close the game

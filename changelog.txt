@@ -1,5 +1,9 @@
 Mega Life Roleplay Mobile
 
+Beta 0.1.103
+- GTA vehicles that are still not found on a phone are reported to the staff by themselves (what the game archive looks like, no personal data)
+- Never takes an old Mega Life model for a GTA one
+
 Beta 0.1.102
 - Fixed: custom weapons (Thorn Reaper, Crimson Oath, paintball markers) stayed the GTA weapon after the game was closed quickly once
 - Fixed: more GTA vehicles found again on phones with another game package

@@ -1,5 +1,11 @@
 Mega Life Roleplay Mobile
 
+Beta 0.1.100
+- Fixed: game closing when a custom bike (Booster, BMW...) comes near you
+- Fixed: crash report when you close the game
+- Fixed: custom vehicles keep their back seats (/detain)
+- Much less writing in the log file
+
 Beta 0.1.98
 - Fixed: game closing while it loads on phones whose graphics driver refuses a shader (signal 4 / SIGTRAP)
 - Fixed: possible crash when another player shoots someone near you

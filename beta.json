@@ -13,8 +13,8 @@
   "apk_version_name": "Beta 0.1.105",
   "apk_url": "https://raw.githubusercontent.com/dragarboucha-bit/repo-mega-verison/main/apk/MegaLife_Beta_0.1.105.apk",
   "apk_sha256": "385d5d3404fc61d29d73c6563994d717cc39a815ca98232098dcbd7613b4a60c",
-  "apk_mandatory": false,
-  "apk_min_version_code": 0,
+  "apk_mandatory": true,
+  "apk_min_version_code": 2105,
   "apk_notes": "MEGA LIFE MOBILE - BETA 0.1",
   "app_testers": []
 }
